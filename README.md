@@ -1,12 +1,12 @@
 # 瑞典語動態筆記本（靜態互動練習站）
 
-此專案是一個**純靜態**的互動練習網站（`site/`），可離線使用；練習進度以瀏覽器 `localStorage` 保存。
+此專案是一個**純靜態**的互動練習網站（`docs/`），可離線使用；練習進度以瀏覽器 `localStorage` 保存。
 
 ## 開始使用（本機）
 
-- 直接用 Finder 開啟 `site/index.html`
+- 直接用 Finder 開啟 `docs/index.html`
 
-更多說明請見：`site/README.md`
+更多說明請見：`docs/README.md`
 
 ## 上傳到 GitHub（程式碼）
 
@@ -18,7 +18,7 @@
 
 - Source: Deploy from a branch
 - Branch: `main`
-- Folder: `/site`
+- Folder: `/docs`
 
 完成後，網站會以 GitHub Pages 網址提供瀏覽。
 
