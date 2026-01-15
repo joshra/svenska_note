@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>瑞典語動態筆記本｜互動練習</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar__title">
+        <div class="topbar__app">瑞典語動態筆記本</div>
+        <div class="topbar__sub">互動練習（純靜態、可離線）</div>
+      </div>
+
+      <nav class="topbar__nav" aria-label="模式切換">
+        <button class="tab" data-route="cards" aria-current="page">字卡</button>
+        <button class="tab" data-route="quiz">測驗</button>
+        <button class="tab" data-route="cloze">填空</button>
+        <button class="tab" data-route="enett">en/ett</button>
+        <button class="tab" data-route="stats">進度</button>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="panel" id="panel-controls">
+        <div class="row">
+          <label class="label" for="filter-tag">篩選主題</label>
+          <select id="filter-tag" class="select"></select>
+
+          <label class="label" for="prompt-side">正面顯示</label>
+          <select id="prompt-side" class="select">
+            <option value="sv">瑞典語</option>
+            <option value="zh">中文</option>
+          </select>
+
+          <label class="label" for="audio-toggle">朗讀</label>
+          <select id="audio-toggle" class="select">
+            <option value="on">開</option>
+            <option value="off">關</option>
+          </select>
+        </div>
+        <div class="muted">
+          資料來源：根目錄的 <code>原始筆記</code>（目前網站使用內建資料集；如需「自動從筆記解析」我也可以再幫你加）。
+        </div>
+      </section>
+
+      <section class="panel" id="panel-content"></section>
+    </main>
+
+    <footer class="footer">
+      <div class="muted">
+        小提示：你可以直接用 Finder 雙擊打開 <code>site/index.html</code> 練習（不需啟動伺服器）。
+      </div>
+    </footer>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,27 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env
+.env
+.env.*
+
+# Dependencies/build artifacts (just in case)
+node_modules/
+dist/
+build/
+.cache/
+
+# Personal / source notes (避免誤上傳到 GitHub 公開)
+/原始筆記
+/Untitled
+
